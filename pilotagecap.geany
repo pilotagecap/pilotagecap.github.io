@@ -1,6 +1,6 @@
 [editor]
-line_wrapping=true
-line_break_column=80
+line_wrapping=false
+line_break_column=72
 auto_continue_multiline=true
 
 [file_prefs]
@@ -27,8 +27,7 @@ long_line_behaviour=1
 long_line_column=72
 
 [files]
-current_page=0
-FILE_NAME_0=2900;Markdown;0;EUTF-8;1;1;1;%2Fhome%2Fpierre%2Fprojets%2Fpilotagecap%2Fdocs%2Findex.md;0;4
+current_page=-1
 
 [VTE]
 last_dir=/home/pierre
