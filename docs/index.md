@@ -1,8 +1,3 @@
----
-title: Pilotage Cap — Investir simplement pour durer
-description: Une approche passive et sobre du patrimoine sur le temps long : bâtir et piloter ensemble avec la méthode PCap, le S&P 500, les semi-conducteurs, Berkshire Hathaway et l'or.
----
-
 # Pilotage Cap
 
 La plupart des méthodes d'investissement demandent trop d'énergie pour ce qu'elles apportent : trop d'analyses, trop de décisions, trop d'émotions. **Pilotage Cap** s'appuie sur la simplicité qui paie : poser un cadre clair, sobre et éprouvé, pensé pour bâtir un patrimoine sur plusieurs décennies et se transmettre sans complication inutile.
