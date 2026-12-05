@@ -1,4 +1,4 @@
-# Pilotage Cap
+# Bienvenue sur Pilotage Cap
 
 La plupart des méthodes d'investissement demandent trop d'énergie pour ce qu'elles apportent : trop d'analyses, trop de décisions, trop d'émotions. **Pilotage Cap** s'appuie sur la simplicité qui paie : poser un cadre clair, sobre et éprouvé, pensé pour bâtir un patrimoine sur plusieurs décennies et se transmettre sans complication inutile.
 
