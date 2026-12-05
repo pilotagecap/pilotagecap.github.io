@@ -3,17 +3,17 @@ title: Pilotage Cap — Investir simplement pour durer
 description: Une approche passive et sobre du patrimoine sur le temps long : bâtir et piloter ensemble avec la méthode PCap, le S&P 500, les semi-conducteurs, Berkshire Hathaway et l'or.
 ---
 
-# :material-compass-outline: Pilotage Cap
+# Pilotage Cap
 
 La plupart des méthodes d'investissement demandent trop d'énergie pour ce qu'elles apportent : trop d'analyses, trop de décisions, trop d'émotions. **Pilotage Cap** s'appuie sur la simplicité qui paie : poser un cadre clair, sobre et éprouvé, pensé pour bâtir un patrimoine sur plusieurs décennies et se transmettre sans complication inutile.
 
 C'est aussi un espace pour avancer ensemble. Ici, on retrouve celles et ceux qui partagent cette même démarche pour construire pas à pas et piloter ce patrimoine dans la durée.
 
-## :material-anchor: Garder le cap sur la durée
+## Garder le cap sur la durée
 
 Construire un patrimoine solide prend du temps — souvent bien plus qu'on ne l'imagine au départ. C'est pour ça que la méthode s'appuie sur l'investissement passif, des frais bas et une régularité tranquille. Plutôt que d'essayer d'anticiper chaque retournement ou de réagir à l'actualité du jour, on mise sur la constance et la patience. Les fluctuations font partie du paysage ; l'important est de ne pas perdre le nord quand le vent tourne.
 
-## :material-view-grid-plus-outline: Des briques complémentaires, pas une usine à gaz
+## Des briques complémentaires, pas une usine à gaz
 
 Pour donner corps à cette démarche, la méthode associe quelques supports faciles à comprendre, chacun avec un rôle précis :
 
@@ -28,5 +28,5 @@ Une méthode n'est durable que si elle reste vivable au quotidien. Pas besoin de
 
 ## Pour aller plus loin ensemble
 
-- :material-file-pdf-box: **La méthode (PDF)** — Retrouver les fondations de la démarche dans un document clair à garder sous la main.
-- :material-email-newsletter: **La lettre de suivi** — Recevoir les repères et points d'étape pour avancer ensemble dans la durée.
+- **La méthode (PDF)** — Retrouver les fondations de la démarche dans un document clair à garder sous la main.
+- **La lettre de suivi** — Recevoir les repères et points d'étape pour avancer ensemble dans la durée.
