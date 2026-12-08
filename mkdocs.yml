@@ -1,6 +1,6 @@
 site_name: Pilotage CAP
 site_description: Documentation et outils
-copyright: '© 2026 PilotageCap - Tous droits réservés'
+copyright: '© 2026 PilotageCAP - Tous droits réservés'
 
 theme:
   name: material
@@ -11,11 +11,13 @@ theme:
     accent: indigo
   features:
     - navigation.indexes
-    - navigation.sections
-    - navigation.expand
     - search.suggest
     - search.highlight
 
 plugins:
   - search
   - awesome-pages
+
+markdown_extensions:
+  - toc:
+      toc_depth: 0
